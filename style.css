@@ -1,0 +1,279 @@
+/* ========================= */
+/* GLOBAL */
+/* ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f7fa;
+}
+
+/* ========================= */
+/* NAVBAR */
+/* ========================= */
+
+.navbar {
+    background: rgba(0, 0, 0, .85) !important;
+    backdrop-filter: blur(10px);
+}
+
+/* ========================= */
+/* BERANDA */
+/* ========================= */
+
+.hero {
+    min-height: 100vh;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, .6),
+            rgba(0, 0, 0, .6)),
+
+        url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRloAvIq9zxBb-IK4gXPYWIykAn3w34DZzT4jnt2v8xBF8pBXNdoAaXmpgh&s=10');
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 1.3rem;
+}
+
+/* ========================= */
+/* TENTANG */
+/* ========================= */
+
+.about-page {
+
+    background:
+
+        linear-gradient(rgba(13, 110, 253, .9),
+            rgba(0, 198, 255, .9)),
+
+        url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1600');
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+    color: white;
+}
+
+.about-box {
+
+    background: rgba(255, 255, 255, .15);
+
+    backdrop-filter: blur(15px);
+
+    padding: 40px;
+
+    border-radius: 25px;
+}
+
+/* ========================= */
+/* FASILITAS */
+/* ========================= */
+
+.facility-page {
+    background: #eef2f7;
+}
+
+.facility-card {
+
+    border: none;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    transition: .4s;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .15);
+}
+
+.facility-card:hover {
+    transform: translateY(-12px);
+}
+
+.facility-card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+/* ========================= */
+/* PPDB */
+/* ========================= */
+
+.ppdb-page {
+
+    background:
+        linear-gradient(135deg,
+            #667eea,
+            #764ba2);
+
+    min-height: 100vh;
+}
+
+.ppdb-box {
+
+    background: white;
+
+    border-radius: 25px;
+
+    padding: 40px;
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .2);
+}
+
+/* ========================= */
+/* KONTAK */
+/* ========================= */
+
+.contact-page {
+
+    background:
+
+        linear-gradient(rgba(0, 0, 0, .75),
+            rgba(0, 0, 0, .75)),
+
+        url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1600');
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-attachment: fixed;
+
+    min-height: 100vh;
+}
+
+.contact-box {
+
+    background: rgba(255, 255, 255, .12);
+
+    backdrop-filter: blur(15px);
+
+    padding: 40px;
+
+    border-radius: 25px;
+
+    color: white;
+}
+
+/* ========================= */
+/* CARD UMUM */
+/* ========================= */
+
+.card {
+
+    transition: .4s;
+
+    border: none;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* ========================= */
+/* STATISTIK */
+/* ========================= */
+
+.stats {
+
+    background: #0d6efd;
+
+    color: white;
+}
+
+.stats h2 {
+
+    font-size: 3rem;
+
+    font-weight: bold;
+}
+
+/* ========================= */
+/* JUDUL SECTION */
+/* ========================= */
+
+.section-title {
+
+    text-align: center;
+
+    font-weight: bold;
+
+    margin-bottom: 50px;
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+footer {
+
+    background: #111;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 25px;
+}
+
+/* ========================= */
+/* DARK MODE */
+/* ========================= */
+
+.dark {
+
+    background: #121212;
+
+    color: white;
+}
+
+.dark .card {
+
+    background: #1f1f1f;
+
+    color: white;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:768px) {
+
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .about-box,
+    .ppdb-box,
+    .contact-box {
+        padding: 25px;
+    }
+
+}

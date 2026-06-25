@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kontak Kami</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #f4f7fb;
+        }
+
+        /* HERO */
+
+        .contact-hero {
+
+            min-height: 60vh;
+
+            background:
+                linear-gradient(rgba(0, 0, 0, .65),
+                    rgba(0, 0, 0, .65)),
+
+                url('data:image/jpeg;base64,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');
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+
+            color: white;
+        }
+
+        .contact-hero h1 {
+            font-size: 4rem;
+            font-weight: bold;
+        }
+
+        /* CARD INFO */
+
+        .info-card {
+
+            background: white;
+
+            border: none;
+
+            border-radius: 25px;
+
+            padding: 30px;
+
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .1);
+
+            height: 100%;
+        }
+
+        .info-card h4 {
+            color: #0d6efd;
+        }
+
+        /* FORM */
+
+        .contact-form {
+
+            background:
+                linear-gradient(135deg,
+                    #1e3c72,
+                    #2a5298);
+
+            color: white;
+
+            border-radius: 25px;
+
+            padding: 40px;
+
+            box-shadow: 0 15px 35px rgba(0, 0, 0, .2);
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+
+            border: none;
+
+            border-radius: 15px;
+
+            padding: 12px;
+        }
+
+        /* MAP */
+
+        .map-box {
+
+            overflow: hidden;
+
+            border-radius: 25px;
+
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .15);
+        }
+
+        /* FOOTER */
+
+        footer {
+
+            background: #111827;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 20px;
+
+            margin-top: 60px;
+        }
+
+        @media(max-width:768px) {
+
+            .contact-hero h1 {
+                font-size: 2.4rem;
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#">
+                🎓 SMK TAQWA BELITANG
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Beranda</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="tentang.html">Tentang</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="katalog.html">Fasilitas</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="bayar.html">bayar</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="kontak.html">Kontak</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- HERO -->
+
+    <section class="contact-hero">
+
+        <div class="container">
+
+            <h1>Hubungi Kami</h1>
+
+            <p class="lead">
+                Kami siap membantu dan menjawab pertanyaan Anda
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- INFO KONTAK -->
+
+    <section class="container py-5">
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+
+                <div class="info-card text-center">
+
+                    <h4>📍 Alamat</h4>
+
+                    <p>
+                        Jl. Pendidikan No. 123<br>
+                        Jakarta Selatan
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="info-card text-center">
+
+                    <h4>📞 Telepon</h4>
+
+                    <p>
+                        (021) 12345678
+                    </p>
+
+                    <p>
+                        0812-3456-7890
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="info-card text-center">
+
+                    <h4>✉️ Email</h4>
+
+                    <p>
+                        info@smktaqwabelitang.sch.id
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FORM + JAM OPERASIONAL -->
+
+    <section class="container py-5">
+
+        <div class="row g-4">
+
+            <div class="col-lg-8">
+
+                <div class="contact-form">
+
+                    <h2 class="mb-4">
+                        Kirim Pesan
+                    </h2>
+
+                    <form onsubmit="kirimPesan(event)">
+
+                        <div class="mb-3">
+
+                            <input type="text" class="form-control" placeholder="Nama Lengkap" required>
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <input type="email" class="form-control" placeholder="Email" required>
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <textarea class="form-control" rows="5" placeholder="Tulis pesan Anda..."
+                                required></textarea>
+
+                        </div>
+
+                        <button class="btn btn-warning w-100">
+
+                            Kirim Pesan
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4">
+
+                <div class="info-card">
+
+                    <h3>🕒 Jam Operasional</h3>
+
+                    <hr>
+
+                    <p><b>Senin - Jumat</b></p>
+                    <p>07.00 - 16.00</p>
+
+                    <p><b>Sabtu</b></p>
+                    <p>07.00 - 12.00</p>
+
+                    <p><b>Minggu</b></p>
+                    <p>Tutup</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- GOOGLE MAPS -->
+
+<main class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold text-success">Hubungi Kantor Desa</h2>
+            <div class="row g-4">
+                <div class="col-12 col-md-6">
+                    <h4 class="fw-bold mb-3 text-success"><i class="fa-solid fa-map-location-dot me-2"></i> Smk Taqwa Belitang</h4>
+                    <div class="ratio ratio-16x9 shadow-sm rounded border">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2039535.4526364538!2d102.24707135000001!3d-3.2302306499999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e3b7617b73c6833%3A0x1039d6ec9908060!2sSumatera%20Selatan!5e0!3m2!1sid!2sid!4v1719161800000!5m2!1sid!2sid"
+                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+
+        © 2026 SMK TAQWA BELITANG
+
+    </footer>
+
+    <script>
+
+        function kirimPesan(event) {
+
+            event.preventDefault();
+
+            alert("Pesan berhasil dikirim!");
+
+        }
+
+    </script>
+
+</body>
+
+</html>
